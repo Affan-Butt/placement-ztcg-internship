@@ -1,0 +1,15 @@
+# Secrets and keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+
+# Generated data and local clutter
+logs/
+__pycache__/
+.venv/
+.DS_Store
